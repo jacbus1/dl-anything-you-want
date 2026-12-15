@@ -2,6 +2,8 @@
 
 [English](README.md) | **繁體中文**
 
+**[Mac 影片研究](docs/zh-TW/video-research.md)** 可處理十個平台的單片連結或本機影片，保存 MP4、時間碼截圖及 Obsidian 研究卡，另可在本機轉錄。[使用 Codex 技能](skills/dl-anything-you-want/SKILL.md)。
+
 **DL Anything You Want** 是 Facebook（FB）、Instagram（IG）、Threads、YouTube、TikTok 的社交媒體下載、轉換及 Profile Research 工作台；網站預設使用英文。作者：[JACKY H. (@jacbus1)](https://github.com/jacbus1)。
 
 > **本機原型。** Compose 已包含 Cobalt；Threads 解析仍屬實驗性。GitHub Pages 只發佈介面，不會運行下載 API。

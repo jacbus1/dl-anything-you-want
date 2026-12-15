@@ -10,7 +10,7 @@
   "scripts": {
     "start": "node --env-file-if-exists=.env server.mjs",
     "test": "node --test",
-    "check": "node --check server.mjs && node --check lib/core.mjs && node --check lib/network.mjs && node --check lib/providers.mjs && node --check lib/profile-research.mjs && node --check web/app.js && node --check web/config.js"
+    "check": "node --check scripts/research-source.mjs && node --check server.mjs && node --check lib/core.mjs && node --check lib/network.mjs && node --check lib/providers.mjs && node --check lib/profile-research.mjs && node --check web/app.js && node --check web/config.js"
   },
   "license": "MIT",
   "author": "JACKY H. (@jacbus1)",

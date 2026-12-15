@@ -2,6 +2,8 @@
 
 **English** | [繁體中文](README.zh-TW.md)
 
+**[Video Research for Mac](docs/en/video-research.md)** accepts links from ten platforms or local movies. Save MP4s, timed frames and Markdown cards with optional offline captions. [Use the Codex skill](skills/dl-anything-you-want/SKILL.md).
+
 **DL Anything You Want** is a social media downloader, converter and profile research workbench for Facebook (FB), Instagram (IG), Threads, YouTube and TikTok. Built by [JACKY H. (@jacbus1)](https://github.com/jacbus1).
 
 > **Local prototype.** Compose includes Cobalt; Threads extraction is experimental. GitHub Pages publishes only the interface, not the download API.

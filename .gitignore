@@ -10,3 +10,13 @@ downloads/
 .DS_Store
 convertor_code_only/
 convertor_code_only.zip
+
+# Local research and development
+__pycache__/
+*.pyc
+.venv/
+*.app/
+review-output/
+.framepocket-runtime/
+.fp-build.*/
+Video Research/

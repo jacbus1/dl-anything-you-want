@@ -7,6 +7,7 @@ The [MIT License](LICENSE) applies to original DL Anything You Want materials, n
 | Component | Relationship | License / primary source |
 | --- | --- | --- |
 | Cobalt API | Separately deployed service used by Facebook, Instagram, TikTok and YouTube adapters; not vendored | [AGPL-3.0](https://github.com/imputnet/cobalt/blob/main/api/LICENSE) |
+| Video Research | Local Mac tools and optional speech model installed separately | [yt-dlp](https://github.com/yt-dlp/yt-dlp) · [PyAV](https://github.com/PyAV-Org/PyAV) · [Pillow](https://github.com/python-pillow/Pillow) · [faster-whisper](https://github.com/SYSTRAN/faster-whisper) · [base](https://huggingface.co/Systran/faster-whisper-base) · [uv](https://github.com/astral-sh/uv) |
 | FFmpeg | Installed from Debian in the application image for PNG and MP3 conversion | [FFmpeg legal and license information](https://ffmpeg.org/legal.html); exact terms depend on the Debian build configuration |
 | Cobalt official web frontend | Not used or redistributed; no Cobalt branding/font assets copied | [CC-BY-NC-SA-4.0 and additional asset conditions](https://github.com/imputnet/cobalt/blob/main/web/README.md) |
 | Node.js | Runtime; base image downloads it separately | [Node.js license and bundled third-party notices](https://github.com/nodejs/node/blob/main/LICENSE) |

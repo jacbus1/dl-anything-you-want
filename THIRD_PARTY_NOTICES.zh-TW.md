@@ -7,6 +7,7 @@
 | 部件 | 使用關係 | 授權／原始來源 |
 | --- | --- | --- |
 | Cobalt API | Facebook、Instagram、TikTok、YouTube 轉接器使用的獨立自架服務；沒有內嵌 | [AGPL-3.0](https://github.com/imputnet/cobalt/blob/main/api/LICENSE) |
+| Video Research | 在本機另行安裝的 Mac 工具及選用語音模型 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) · [PyAV](https://github.com/PyAV-Org/PyAV) · [Pillow](https://github.com/python-pillow/Pillow) · [faster-whisper](https://github.com/SYSTRAN/faster-whisper) · [base](https://huggingface.co/Systran/faster-whisper-base) · [uv](https://github.com/astral-sh/uv) |
 | FFmpeg | Docker app 映像從 Debian 安裝，用於 PNG／MP3 轉換 | [FFmpeg 法律及授權資料](https://ffmpeg.org/legal.html)；實際條款視 Debian build 設定而定 |
 | Cobalt 官方前端 | 沒有使用或分發；沒有複製品牌／字型資產 | [CC-BY-NC-SA-4.0 及個別資產條件](https://github.com/imputnet/cobalt/blob/main/web/README.md) |
 | Node.js | 執行環境；由基礎映像另外取得 | [Node.js 授權及第三方聲明](https://github.com/nodejs/node/blob/main/LICENSE) |
